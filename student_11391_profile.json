@@ -1,0 +1,51 @@
+{
+  "student_id": 11391,
+  "course": {
+    "module": "AAA",
+    "presentation": "2013J"
+  },
+  "profile": {
+    "gender": "M",
+    "region": "East Anglian Region",
+    "age_band": "55<=",
+    "highest_education": "HE Qualification",
+    "imd_band": "90-100%",
+    "disability": "N",
+    "final_result": "Pass"
+  },
+  "registration": {
+    "date_registration": -159.0,
+    "date_unregistration": null
+  },
+  "assessments": [
+    {
+      "id_assessment": 1752,
+      "assessment_type": "TMA",
+      "score": 78.0
+    },
+    {
+      "id_assessment": 1753,
+      "assessment_type": "TMA",
+      "score": 85.0
+    },
+    {
+      "id_assessment": 1754,
+      "assessment_type": "TMA",
+      "score": 80.0
+    },
+    {
+      "id_assessment": 1755,
+      "assessment_type": "TMA",
+      "score": 85.0
+    },
+    {
+      "id_assessment": 1756,
+      "assessment_type": "TMA",
+      "score": 82.0
+    }
+  ],
+  "vle_activity": {
+    "active_days": 196,
+    "total_clicks": 934
+  }
+}
